@@ -1,0 +1,8 @@
+order_id,customer,order_date,product,quantity,price
+1,John Doe,01/06/2024,Apple,2,10
+2,Jane Smith,2024-06-02,Banana,3,5
+3,John Doe,3rd June 2024,Orange,1,8
+4,Alice,04/06/2024,Mango,,15
+4,Alice,04/06/2024,Mango,,15
+5,Alice,,Mango,1,15
+6,Bonnie,,Banana,1,15
